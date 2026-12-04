@@ -15,7 +15,7 @@ Protótipo navegável do PatrimonyGO que reúne a exploração do patrimônio cu
 
 O acesso começa pelo MVP, com seleção entre Santos e Belo Horizonte, roteiros culturais, radar, mapa, check-in, missões com quiz, álbum e pontuação. A interface também apresenta opções de acessibilidade, como alto contraste, fonte ampliada e avisos por voz.
 
-Ao final da visita, a pessoa pode selecionar **Finalizar visita e criar lembrança** e, em seguida, **Criar minha lembrança**. O botão **Voltar ao início** retorna à tela inicial do PatrimonyGO.
+Ao final da visita, o visitante pode selecionar **Finalizar visita e criar lembrança** e, em seguida, **Criar minha lembrança**. O botão **Voltar ao início** retorna à tela inicial do PatrimonyGO.
 
 A criação da lembrança é opcional. Encerrar a visita pelo botão não marca paradas nem concede pontos automaticamente.
 
@@ -26,13 +26,13 @@ Versão interativa das pistas que antes eram apresentadas em vídeo. Há duas tr
 - **Neocolonial** (Escola Estadual Pedro II): 7 pistas e a última missão.
 - **Modernista**: Edifício Niemeyer, Museu de Arte da Pampulha, Palácio Capanema e Edifício JK, mais a última missão.
 
-Em cada pista, a pessoa lê o que observar e o comando da foto, tira a foto pelo próprio app (câmera ou galeria), o que conclui a missão, e, na trilha Modernista, revela as dicas uma a uma para descobrir o próximo edifício. Os botões **Ouvir** e **A+** leem a pista em voz alta e aumentam a letra. Na última missão, as fotos aparecem numa galeria e podem virar um **álbum PatrimonyGO** (imagem 1080×1350 para salvar ou compartilhar). A última missão também leva à experiência de lembrança.
+Em cada pista, o visitante lê o que observar e o comando da foto, tira a foto pelo próprio app (câmera ou galeria), o que conclui a missão, e, na trilha Modernista, revela as dicas uma a uma para descobrir o próximo edifício. Os botões **Ouvir** e **A+** leem a pista em voz alta e aumentam a letra. Na última missão, as fotos aparecem numa galeria e podem virar um **álbum PatrimonyGO** (imagem 1080×1350 para salvar ou compartilhar). A última missão também leva à experiência de lembrança.
 
 Cada pista tem um endereço próprio, para uso com QR Codes espalhados pelo espaço: `caca/#neocolonial-3`, `caca/#modernista-final`. O conteúdo fica em `caca/trilhas.json`.
 
 ## Lembrança Imperial
 
-A pessoa escolhe Dom Pedro II ou a imperatriz Teresa Cristina, usa uma foto da câmera ou da galeria, ajusta o enquadramento e cria uma montagem com a marca do PatrimonyGO. As configurações da exposição (perfis para marcar e logo do parceiro) ficam no `CONFIG`, no início do script de `totem/index.html`. As pinturas são reproduções de obras em domínio público: Pedro II por François-René Moreaux (1850), fonte Wikimedia Commons/Lacombe e Museu Imperial; Teresa Cristina por José Correia de Lima (c. 1843), acervo Museu Imperial, fonte Wikimedia Commons/Revista de História da Biblioteca Nacional. A ficha desta última obra a identifica como “retrato infiel”. Os retratos digitais escolhidos para a experiência não foram identificados como os quadros físicos da escola.
+O visitante escolhe Dom Pedro II ou a imperatriz Teresa Cristina, usa uma foto da câmera ou da galeria, ajusta o enquadramento e cria uma montagem com a marca do PatrimonyGO. As configurações da exposição (perfis para marcar e logo do parceiro) ficam no `CONFIG`, no início do script de `totem/index.html`. As pinturas são reproduções de obras em domínio público: Pedro II por François-René Moreaux (1850), fonte Wikimedia Commons/Lacombe e Museu Imperial; Teresa Cristina por José Correia de Lima (c. 1843), acervo Museu Imperial, fonte Wikimedia Commons/Revista de História da Biblioteca Nacional. A ficha desta última obra a identifica como “retrato infiel”. Os retratos digitais escolhidos para a experiência não foram identificados como os quadros físicos da escola.
 
 ## Privacidade da foto
 

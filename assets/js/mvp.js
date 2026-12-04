@@ -45,7 +45,7 @@ function openA11y(){
   ${sw('voz','Avisos por voz','Fala quando um patrimônio entra no raio e lê as missões')}
   ${sw('vib','Vibração','Vibra ao se aproximar (Android)')}
   <div class="tog"><div><b>🤟 Libras (VLibras)</b><small>Tradução de textos em Libras por avatar — ativada na versão publicada do app</small></div><span class="acc"><em style="background:#e3f2fd;color:#0d47a1">em breve</em></span></div>
-  <p class="note">O app é compatível com leitores de tela (TalkBack e VoiceOver). Para pessoas cegas, o radar complementa — e não substitui — a bengala ou o cão-guia: a precisão do GPS na rua é de 5 a 15 m.</p>
+  <p class="note">O app é compatível com leitores de tela (TalkBack e VoiceOver). Para visitantes cegos, o radar complementa — e não substitui — a bengala ou o cão-guia: a precisão do GPS na rua é de 5 a 15 m.</p>
   <button class="btn p" style="margin-top:14px" onclick="closeModal()">Pronto</button>`);
 }
 

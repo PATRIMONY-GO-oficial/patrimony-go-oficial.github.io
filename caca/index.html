@@ -233,7 +233,7 @@ function final(k){
     <h2>Quase lá!</h2>
     <p class="desc">${esc(tr.final)}</p>
     <div class="blk" style="text-align:left"><h3>📷 Suas missões de foto</h3><p><b>${done}</b> de ${total} pistas concluídas.</p>
-      ${minhas.length?`<p style="font-size:14px">Cada pessoa enxerga o patrimônio de um jeito. Esta é a sua visão:</p>
+      ${minhas.length?`<p style="font-size:14px">Cada visitante enxerga o patrimônio de um jeito. Esta é a sua visão:</p>
       <div class="galeria">${minhas.map(([n,f])=>`<figure><img src="${f.url}" alt="Sua foto da pista ${n}"><figcaption>Pista ${n}</figcaption></figure>`).join('')}</div>
       <button class="btn p" onclick="montarAlbum('${k}')">🖼️ Montar meu álbum PatrimonyGO</button>
       <div class="album" id="album"></div>
